@@ -6,6 +6,6 @@ updates:
       interval: "monthly"
 
   - package-ecosystem: "npm"
-    directory: "/code"
+    directory: "/code/src"
     schedule:
       interval: "weekly"
